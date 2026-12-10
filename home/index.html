@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/flexbox.css">
     <link rel="stylesheet" href="css/grid.css">
     <link rel="stylesheet" href="css/rwd.css">
+    <link rel="stylesheet" href="css/food.css?version=0.1">
 </head>
 <body>
 
@@ -19,12 +20,22 @@
 
 <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
 
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
 <div id="app">
   {{ message }}
 </div>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<div id="app2">
+  <div>
+    <figure v-for="x in manyFoods">
+      <img v-bind:src="x.url">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
+
 <script src="js/vue.js"></script>
+<script src="js/food.js"></script>
 
 <header class="navbar">
     <button id="menuToggle" class="menu-toggle"
